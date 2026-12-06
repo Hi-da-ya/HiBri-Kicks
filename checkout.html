@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | HiBri Kicks</title>
+  <meta name="description" content="Enter your delivery details and place your order.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">HiBri Kicks</a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open the menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav-right" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="sneakers.html">Sneakers</a></li>
+        </ul>
+        <a class="nav-cart" href="cart.html">Cart (4)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-head">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="cart.html">Cart</a></li><li aria-current="page">Checkout</li></ol></nav>
+        <h1>Checkout</h1>
+      </div>
+
+      <div class="checkout-layout">
+        <!-- When you learn PHP, change action to "place-order.php" and method to "post" -->
+        <form class="checkout-form" action="success.html" method="get">
+          <fieldset>
+            <legend>Contact details</legend>
+            <div class="field-row field-row--2">
+              <div class="field">
+                <label for="fullname">Full name</label>
+                <input type="text" id="fullname" name="fullname" autocomplete="name" placeholder="Jane Wanjiku" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="0712 345 678" pattern="(\+254|0)[17][0-9]{8}" title="Enter a Kenyan number, for example 0712345678" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="name@email.com" required>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Delivery address</legend>
+            <div class="field">
+              <label for="street">Street / estate</label>
+              <input type="text" id="street" name="street" autocomplete="street-address" placeholder="Street, building, house number" required>
+            </div>
+            <div class="field-row field-row--2">
+              <div class="field">
+                <label for="town">Town / city</label>
+                <input type="text" id="town" name="town" autocomplete="address-level2" placeholder="Nakuru" required>
+              </div>
+              <div class="field">
+                <label for="county">County</label>
+                <input type="text" id="county" name="county" autocomplete="address-level1" placeholder="Nakuru County" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="notes">Delivery notes (optional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="Landmark, gate colour, who to ask for"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Payment method</legend>
+            <label class="pay-option"><input type="radio" name="payment" value="mpesa" checked> M-Pesa</label>
+            <label class="pay-option"><input type="radio" name="payment" value="card"> Card</label>
+            <label class="pay-option"><input type="radio" name="payment" value="cod"> Pay on delivery</label>
+          </fieldset>
+
+          <button class="btn btn--block" type="submit">Place order</button>
+        </form>
+
+        <aside class="summary" aria-labelledby="summary-title">
+          <h2 id="summary-title">Order summary</h2>
+          <div class="mini-item">
+            <img src="images/shoe-volt.svg" alt="" width="400" height="400">
+            <div><p class="name">Volt Runner</p><p class="meta">Size 42 / Qty 1</p></div>
+            <p class="amount">KSh 6,500</p>
+          </div>
+          <div class="mini-item">
+            <img src="images/shoe-midnight.svg" alt="" width="400" height="400">
+            <div><p class="name">Midnight High</p><p class="meta">Size 43 / Qty 1</p></div>
+            <p class="amount">KSh 7,200</p>
+          </div>
+          <div class="mini-item">
+            <img src="images/shoe-retro.svg" alt="" width="400" height="400">
+            <div><p class="name">Retro Sprint</p><p class="meta">Size 41 / Qty 2</p></div>
+            <p class="amount">KSh 11,800</p>
+          </div>
+          <hr>
+          <dl>
+            <div class="row"><dt>Subtotal</dt><dd>KSh 25,500</dd></div>
+            <div class="row"><dt>Delivery</dt><dd>KSh 350</dd></div>
+          </dl>
+          <hr>
+          <dl>
+            <div class="row total"><dt>Total</dt><dd>KSh 25,850</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">HiBri Kicks</a>
+          <p>Bold kicks for every street.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <ul>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="sneakers.html">Sneakers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">X</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 HiBri Kicks. Student project.</p>
+    </div>
+  </footer>
+</body>
+</html>

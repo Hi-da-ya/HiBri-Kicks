@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Women's kicks | HiBri Kicks</title>
+  <meta name="description" content="Browse women's kicks at HiBri Kicks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">HiBri Kicks</a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open the menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav-right" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html" aria-current="page">Women</a></li>
+          <li><a href="sneakers.html">Sneakers</a></li>
+        </ul>
+        <a class="nav-cart" href="cart.html">Cart (4)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-head">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Women</li></ol></nav>
+        <h1>Women's kicks</h1>
+        <p class="count">Showing 6 of 18 products</p>
+      </div>
+
+      <div class="shop-bar">
+        <form class="sort" action="women.html" method="get">
+          <label for="sort">Sort by</label>
+          <div class="sort-row">
+            <select id="sort" name="sort">
+              <option value="featured">Featured</option>
+              <option value="newest">Newest</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+            </select>
+            <button class="btn btn--outline" type="submit">Sort</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="shop-layout">
+        <form class="filters" action="women.html" method="get" aria-label="Filter products">
+          <fieldset>
+            <legend>Category</legend>
+            <label class="check"><input type="checkbox" name="category" value="men"> Men</label>
+            <label class="check"><input type="checkbox" name="category" value="women" checked> Women</label>
+            <label class="check"><input type="checkbox" name="category" value="sneakers"> Sneakers</label>
+          </fieldset>
+          <fieldset>
+            <legend>Size</legend>
+            <div class="chips">
+            <label class="chip"><input type="checkbox" name="size" value="38"><span>38</span></label>
+            <label class="chip"><input type="checkbox" name="size" value="39"><span>39</span></label>
+            <label class="chip"><input type="checkbox" name="size" value="40"><span>40</span></label>
+            <label class="chip"><input type="checkbox" name="size" value="41"><span>41</span></label>
+            <label class="chip"><input type="checkbox" name="size" value="42"><span>42</span></label>
+            <label class="chip"><input type="checkbox" name="size" value="43"><span>43</span></label>
+            <label class="chip"><input type="checkbox" name="size" value="44"><span>44</span></label>
+            <label class="chip"><input type="checkbox" name="size" value="45"><span>45</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Price (KSh)</legend>
+            <div class="price-range">
+              <div>
+                <label class="visually-hidden" for="min-price">Minimum price</label>
+                <input type="number" id="min-price" name="min" min="0" step="100" placeholder="Min">
+              </div>
+              <div>
+                <label class="visually-hidden" for="max-price">Maximum price</label>
+                <input type="number" id="max-price" name="max" min="0" step="100" placeholder="Max">
+              </div>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Colour</legend>
+            <div class="swatches">
+            <label class="swatch"><input type="checkbox" name="colour" value="Black"><span style="background:#0a0a0a"></span><span class="visually-hidden">Black</span></label>
+            <label class="swatch"><input type="checkbox" name="colour" value="Grey"><span style="background:#6b6b6b"></span><span class="visually-hidden">Grey</span></label>
+            <label class="swatch"><input type="checkbox" name="colour" value="Light grey"><span style="background:#b5b5b5"></span><span class="visually-hidden">Light grey</span></label>
+            <label class="swatch"><input type="checkbox" name="colour" value="Lime"><span style="background:#c8ff00"></span><span class="visually-hidden">Lime</span></label>
+            <label class="swatch"><input type="checkbox" name="colour" value="White"><span style="background:#ffffff"></span><span class="visually-hidden">White</span></label>
+            </div>
+          </fieldset>
+          <button class="btn btn--block" type="submit">Apply filters</button>
+        </form>
+
+        <section aria-labelledby="results-title">
+          <h2 id="results-title" class="visually-hidden">Products</h2>
+      <ul class="product-grid">
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-blush.svg" alt="Blush Platform sneaker: pastel pink and lilac platform sneaker" width="400" height="400" loading="lazy">
+            <span class="tag">New</span>
+            </div>
+            <h3>Blush Platform</h3>
+            <p class="price">KSh 7,400</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-mono.svg" alt="Cloud Trainer sneaker: light grey and white everyday trainer" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Cloud Trainer</h3>
+            <p class="price">KSh 6,100</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-volt.svg" alt="Volt Runner W sneaker: chunky white sneaker with neon lime panels" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Volt Runner W</h3>
+            <p class="price">KSh 6,500</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-cobalt.svg" alt="Cobalt Court W sneaker: blue and white court sneaker" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Cobalt Court W</h3>
+            <p class="price">KSh 6,200</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-dune.svg" alt="Sand Low sneaker: beige suede low-top sneaker with a gum sole" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Sand Low</h3>
+            <p class="price">KSh 6,800</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-retro.svg" alt="Berry Sprint sneaker: red and white retro running shoe" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Berry Sprint</h3>
+            <p class="price">KSh 5,900</p>
+          </a>
+        </li>
+      </ul>
+          <nav class="pagination" aria-label="Pagination">
+            <ul>
+              <li><a href="#" aria-current="page">1</a></li>
+              <li><a href="#">2</a></li>
+              <li><a href="#">3</a></li>
+              <li><a href="#">Next</a></li>
+            </ul>
+          </nav>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">HiBri Kicks</a>
+          <p>Bold kicks for every street.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <ul>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="sneakers.html">Sneakers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">X</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 HiBri Kicks. Student project.</p>
+    </div>
+  </footer>
+</body>
+</html>

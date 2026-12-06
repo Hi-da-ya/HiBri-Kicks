@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your cart | HiBri Kicks</title>
+  <meta name="description" content="Review the items in your cart.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">HiBri Kicks</a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open the menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav-right" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="sneakers.html">Sneakers</a></li>
+        </ul>
+        <a class="nav-cart" href="cart.html">Cart (4)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-head">
+        <h1>Your cart</h1>
+        <p class="count">3 products</p>
+      </div>
+
+      <div class="cart-layout">
+        <section aria-label="Cart items">
+          <div class="cart-head" aria-hidden="true"><span>Product</span><span></span><span>Quantity</span><span>Price</span></div>
+          <ul>
+        <li class="cart-item">
+          <img src="images/shoe-volt.svg" alt="Volt Runner sneaker" width="400" height="400">
+          <div class="info">
+            <h3>Volt Runner</h3>
+            <p class="meta">Size: 42</p>
+            <button class="remove-btn" type="button">Remove</button>
+          </div>
+          <div class="qty-cell">
+            <label class="visually-hidden" for="qty-volt">Quantity for Volt Runner</label>
+            <input type="number" id="qty-volt" name="qty-volt" min="1" max="10" value="1">
+          </div>
+          <p class="line-price">KSh 6,500</p>
+        </li>
+        <li class="cart-item">
+          <img src="images/shoe-midnight.svg" alt="Midnight High sneaker" width="400" height="400">
+          <div class="info">
+            <h3>Midnight High</h3>
+            <p class="meta">Size: 43</p>
+            <button class="remove-btn" type="button">Remove</button>
+          </div>
+          <div class="qty-cell">
+            <label class="visually-hidden" for="qty-midnight">Quantity for Midnight High</label>
+            <input type="number" id="qty-midnight" name="qty-midnight" min="1" max="10" value="1">
+          </div>
+          <p class="line-price">KSh 7,200</p>
+        </li>
+        <li class="cart-item">
+          <img src="images/shoe-retro.svg" alt="Retro Sprint sneaker" width="400" height="400">
+          <div class="info">
+            <h3>Retro Sprint</h3>
+            <p class="meta">Size: 41</p>
+            <button class="remove-btn" type="button">Remove</button>
+          </div>
+          <div class="qty-cell">
+            <label class="visually-hidden" for="qty-retro">Quantity for Retro Sprint</label>
+            <input type="number" id="qty-retro" name="qty-retro" min="1" max="10" value="2">
+          </div>
+          <p class="line-price">KSh 11,800</p>
+        </li>
+          </ul>
+        </section>
+
+        <aside class="summary" aria-labelledby="summary-title">
+          <h2 id="summary-title">Order summary</h2>
+          <form class="code-form" action="cart.html" method="get">
+            <label class="visually-hidden" for="code">Discount code</label>
+            <input type="text" id="code" name="code" placeholder="Discount code">
+            <button class="btn btn--outline" type="submit">Apply</button>
+          </form>
+          <hr>
+          <dl>
+            <div class="row"><dt>Subtotal</dt><dd>KSh 25,500</dd></div>
+            <div class="row"><dt>Delivery</dt><dd>KSh 350</dd></div>
+          </dl>
+          <hr>
+          <dl>
+            <div class="row total"><dt>Total</dt><dd>KSh 25,850</dd></div>
+          </dl>
+          <a class="btn btn--block" href="checkout.html">Proceed to checkout</a>
+          <a class="btn btn--outline btn--block" href="sneakers.html">Continue shopping</a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">HiBri Kicks</a>
+          <p>Bold kicks for every street.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <ul>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="sneakers.html">Sneakers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">X</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 HiBri Kicks. Student project.</p>
+    </div>
+  </footer>
+</body>
+</html>

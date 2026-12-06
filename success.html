@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order placed | HiBri Kicks</title>
+  <meta name="description" content="Your HiBri Kicks order has been placed.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">HiBri Kicks</a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open the menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav-right" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="sneakers.html">Sneakers</a></li>
+        </ul>
+        <a class="nav-cart" href="cart.html">Cart (4)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="success">
+        <div class="success-icon">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 6 9 17l-5-5" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h1>Order placed!</h1>
+        <p>Thank you. We have received your order and will call you to confirm delivery.</p>
+
+        <section class="order-card" aria-labelledby="order-title">
+          <h2 id="order-title" class="visually-hidden">Order details</h2>
+          <dl>
+            <div class="row row--big"><dt>Order number</dt><dd>HK-000123</dd></div>
+            <div class="row"><dt>Items</dt><dd>4 pairs</dd></div>
+            <div class="row"><dt>Payment method</dt><dd>M-Pesa</dd></div>
+            <div class="row"><dt>Estimated delivery</dt><dd>2 to 4 days</dd></div>
+            <div class="row row--big"><dt>Total</dt><dd>KSh 25,850</dd></div>
+          </dl>
+        </section>
+
+        <div class="actions">
+          <a class="btn" href="sneakers.html">Continue shopping</a>
+          <a class="btn btn--outline" href="index.html">Back to home</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">HiBri Kicks</a>
+          <p>Bold kicks for every street.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <ul>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="sneakers.html">Sneakers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">X</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 HiBri Kicks. Student project.</p>
+    </div>
+  </footer>
+</body>
+</html>

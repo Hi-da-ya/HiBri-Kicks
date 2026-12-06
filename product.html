@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volt Runner | HiBri Kicks</title>
+  <meta name="description" content="Volt Runner sneaker, KSh 6,500.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">HiBri Kicks</a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Open the menu">
+      <label class="nav-burger" for="nav-toggle" aria-hidden="true"><span></span><span></span><span></span></label>
+
+      <nav class="nav-right" aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html" aria-current="page">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="sneakers.html">Sneakers</a></li>
+        </ul>
+        <a class="nav-cart" href="cart.html">Cart (4)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <div class="page-head">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="men.html">Men</a></li><li aria-current="page">Volt Runner</li></ol></nav>
+      </div>
+
+      <div class="product-layout">
+        <div class="gallery">
+          <div class="gallery-main">
+            <img src="images/shoe-volt.svg" alt="Volt Runner sneaker in white and neon lime" width="400" height="400">
+          </div>
+          <ul class="gallery-thumbs">
+          <li><img src="images/shoe-volt.svg" alt="Volt Runner, view 1 of 4" width="400" height="400"></li>
+          <li><img src="images/shoe-volt.svg" alt="Volt Runner, view 2 of 4" width="400" height="400"></li>
+          <li><img src="images/shoe-volt.svg" alt="Volt Runner, view 3 of 4" width="400" height="400"></li>
+          <li><img src="images/shoe-volt.svg" alt="Volt Runner, view 4 of 4" width="400" height="400"></li>
+          </ul>
+        </div>
+
+        <div class="product-info">
+          <p class="brand">HiBri Kicks / Men</p>
+          <h1>Volt Runner</h1>
+          <p class="big-price">KSh 6,500</p>
+          <p class="rating">Rated 4.5 out of 5 (24 reviews)</p>
+          <p class="desc">A chunky everyday runner with a breathable mesh upper, a cushioned platform sole and neon lime panels that stand out on any street.</p>
+
+          <form action="cart.html" method="get">
+            <fieldset class="field">
+              <legend class="label">Select size (EU)</legend>
+              <div class="chips">
+              <label class="chip"><input type="radio" name="size" value="38" required><span>38</span></label>
+              <label class="chip"><input type="radio" name="size" value="39"><span>39</span></label>
+              <label class="chip"><input type="radio" name="size" value="40"><span>40</span></label>
+              <label class="chip"><input type="radio" name="size" value="41"><span>41</span></label>
+              <label class="chip"><input type="radio" name="size" value="42" checked><span>42</span></label>
+              <label class="chip"><input type="radio" name="size" value="43"><span>43</span></label>
+              <label class="chip"><input type="radio" name="size" value="44"><span>44</span></label>
+              <label class="chip"><input type="radio" name="size" value="45"><span>45</span></label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="qty">Quantity</label>
+              <input class="qty" type="number" id="qty" name="qty" min="1" max="10" value="1">
+            </div>
+            <div class="buy-actions">
+              <button class="btn" type="submit">Add to cart</button>
+              <button class="btn btn--outline" type="button">Add to wishlist</button>
+            </div>
+          </form>
+
+          <div class="accordion">
+            <details>
+              <summary>Product details</summary>
+              <p>Mesh and synthetic upper, rubber outsole, padded collar. True to size; if you are between sizes, go up one.</p>
+            </details>
+            <details>
+              <summary>Shipping and returns</summary>
+              <p>Delivery in 2 to 4 days within Kenya. Unworn pairs can be returned within 7 days.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="container section" aria-labelledby="more-title">
+      <div class="section-head">
+        <h2 id="more-title">You may also like</h2>
+        <a class="text-link" href="men.html">View all</a>
+      </div>
+      <ul class="product-grid">
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-midnight.svg" alt="Midnight High sneaker: black high-top sneaker with a white sole" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Midnight High</h3>
+            <p class="price">KSh 7,200</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-retro.svg" alt="Retro Sprint sneaker: red and white retro running shoe" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Retro Sprint</h3>
+            <p class="price">KSh 5,900</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-dune.svg" alt="Dune Suede Low sneaker: beige suede low-top sneaker with a gum sole" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Dune Suede Low</h3>
+            <p class="price">KSh 6,800</p>
+          </a>
+        </li>
+        <li class="product-card">
+          <a href="product.html">
+            <div class="thumb">
+              <img src="images/shoe-ash.svg" alt="Ash Trail sneaker: grey and orange chunky trainer" width="400" height="400" loading="lazy">
+            </div>
+            <h3>Ash Trail</h3>
+            <p class="price">KSh 8,400</p>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">HiBri Kicks</a>
+          <p>Bold kicks for every street.</p>
+        </div>
+        <div>
+          <h2>Shop</h2>
+          <ul>
+            <li><a href="men.html">Men</a></li>
+            <li><a href="women.html">Women</a></li>
+            <li><a href="sneakers.html">Sneakers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Help</h2>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow</h2>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">X</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 HiBri Kicks. Student project.</p>
+    </div>
+  </footer>
+</body>
+</html>

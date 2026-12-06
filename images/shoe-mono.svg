@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Light grey and white everyday trainer">
+<rect width="400" height="400" fill="#E6E6E6"/>
+<ellipse cx="205" cy="310" rx="170" ry="12" fill="#000" opacity="0.18"/>
+  <g transform="translate(0,62)">
+    <path d="M40 196 L44 100 Q46 78 70 74 L128 84 Q150 50 180 46 Q205 44 214 66 L228 100 Q252 122 296 128 Q345 134 372 156 Q392 172 388 196 Z" fill="#EDEDED"/>
+    <path d="M296 128 Q345 134 372 156 Q392 172 388 196 L306 196 Q318 160 296 128 Z" fill="#BDBDBD"/>
+    <path d="M40 196 L44 100 Q46 78 70 74 L96 78 Q84 135 90 196 Z" fill="#BDBDBD"/>
+    <path d="M70 74 L128 84 Q108 104 70 94 Z" fill="#1A1A1A"/>
+    <path d="M112 176 Q175 150 252 124" stroke="#BDBDBD" stroke-width="14" stroke-linecap="round" fill="none"/>
+    <line x1="141" y1="90" x2="159" y2="78" stroke="#333333" stroke-width="5" stroke-linecap="round"/>
+    <line x1="161" y1="98" x2="179" y2="86" stroke="#333333" stroke-width="5" stroke-linecap="round"/>
+    <line x1="181" y1="106" x2="199" y2="94" stroke="#333333" stroke-width="5" stroke-linecap="round"/>
+    <line x1="201" y1="114" x2="219" y2="102" stroke="#333333" stroke-width="5" stroke-linecap="round"/>
+    <line x1="221" y1="122" x2="239" y2="110" stroke="#333333" stroke-width="5" stroke-linecap="round"/>
+    <rect x="24" y="196" width="374" height="8" fill="#9A9A9A"/>
+    <path d="M24 204 H398 V214 Q398 246 360 246 H62 Q24 246 24 214 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
